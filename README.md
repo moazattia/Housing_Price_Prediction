@@ -46,6 +46,8 @@ Scikit-learn: For machine learning tasks, including data preprocessing, model tr
 
 XGBoost: For using the XGBoost regressor model.
 
+Light GBM : For using the lgbm regressor model
+
 Joblib: For saving and loading machine learning models.
 
 Missingno: For visualizing missing data.
@@ -76,6 +78,8 @@ Random Forest Regressor
 
 XGBoost Regressor
 
+lgbm regressor
+
 The models are compared based on their RMSE scores to select the best-performing one.
 
 Hyperparameter Tuning: The best model, which is the XGBoost Regressor, is further optimized by tuning its hyperparameters using GridSearchCV.
@@ -84,8 +88,8 @@ Model Evaluation: The final tuned model is evaluated on the test dataset to asse
 
 ## 📈 Results
 
-After training and evaluating various models, the XGBoost Regressor with tuned hyperparameters was found to be the best-performing model. The final evaluation on the test dataset yielded the following result:
+After training and evaluating various models, the lgbm regressor with tuned hyperparameters was found to be the best-performing model. The final evaluation on the test dataset yielded the following result:
 
-RMSE on Test Dataset: $46,183.26
+RMSE on Test Dataset: $43208.56
 
-This indicates that, on average, the model's predictions for the median house value are off by approximately $46,183.
+This indicates that, on average, the model's predictions for the median house value are off by approximately $43208.56.
